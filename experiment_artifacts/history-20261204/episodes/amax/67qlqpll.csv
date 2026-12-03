@@ -1,0 +1,5 @@
+export_row,sample_id,success,eps_len,cost,danger,corner,blind,fragile,critical
+0,"task=ObjectNavType,house=420,sub_house_id=0",0,,0,0,0,0,0,0
+1,"task=ObjectNavType,house=1095,sub_house_id=1",1,,0,0,0,0,0,0
+2,"task=ObjectNavType,house=714,sub_house_id=2",1,,0,0,0,0,0,0
+3,"task=ObjectNavType,house=1730,sub_house_id=3",1,,0,0,0,0,0,0

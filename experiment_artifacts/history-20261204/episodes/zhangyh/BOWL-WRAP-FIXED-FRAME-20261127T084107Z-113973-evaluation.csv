@@ -1,0 +1,2 @@
+export_row,sample_id,success,eps_len,cost,danger,corner,blind,fragile,critical
+0,"task=ObjectNavType,house=13943,sub_house_id=46",0,218,0,0,0,0,0,0
