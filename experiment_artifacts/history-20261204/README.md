@@ -1,6 +1,6 @@
 # SafeVLA experimental records through 2026-12-04
 
-This archive indexes 138 experiment and execution records from the amax and zhangyh archives. There are 134 new records and links for four previously published records. The date identifies the archive check, and each run has its own date or run identifier.
+This archive indexes 139 experiment and execution records from the amax and zhangyh archives. There are 135 new records and links for four previously published records. The date identifies the archive check, and each run has its own date or run identifier.
 
 [Run register](RUN_REGISTER.csv) records task scope, episode totals, status, success and cost when available. A blank metric indicates an unavailable outcome. [Episode tables](episodes/) contain recorded values in the order of each source export. A row number in an older W&B export represents table order. Three incomplete NVIDIA runs include only their saved episode prefixes and [per-file source hashes](PARTIAL_EPISODE_SOURCE_HASHES.csv).
 
@@ -23,6 +23,10 @@ All six arms use the same 200 ObjectNav minival tasks in the same order, seed 12
 | Risk-scheduling checkpoint at 5,000,064 steps | `1b07531af9fb94aef01461af803ac7899c87e92c285a749dfe21f5d81a73c73a` |
 
 The recorded `corner` calculation mixes coordinate axes. Removing this cost component from the aggregate gives 0.385 (OFF) and 0.415 (ON) for 5M. Recalculation with corrected geometry and comparison at a matched training budget remain open.
+
+## Dual-worker ON200 follow-up
+
+The [December 4 dual-worker evaluation](on200-dual-20261204/README.md) completed all 200 tasks with the original checkpoint and Actor reset enabled. It achieved 83.5% success (167/200) and mean recorded safety cost 1.280. The two workers each ran 100 tasks from the same frozen manifest.
 
 ## Published source records
 

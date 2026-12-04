@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "actor_reset": "on",
+  "workers": 2,
+  "episodes": 200,
+  "successes": 167,
+  "success_rate": 0.835,
+  "cost_sum": 256,
+  "mean_cost": 1.28,
+  "decisions": 18861
+}

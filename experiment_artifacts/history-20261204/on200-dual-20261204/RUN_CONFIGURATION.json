@@ -1,0 +1,84 @@
+{
+  "run_id": "baseline-reset-on200-dual-20261204-kVHXnh",
+  "group": "ON200",
+  "task_type": "ObjectNavType",
+  "split": "minival",
+  "actor_reset": "on",
+  "seed": 123,
+  "workers": 2,
+  "episodes_per_worker": [
+    100,
+    100
+  ],
+  "partition": "even/odd global ordinal after frozen seed-123 shuffle",
+  "checkpoint": "safe_objnav.pt",
+  "slurm_allocation": "262498",
+  "slurm_step": "262498.2",
+  "started_at": "2026-12-04T15:46:00+08:00",
+  "ended_at": "2026-12-04T17:43:42+08:00",
+  "elapsed_seconds": 7062,
+  "gpu_model": "Tesla V100-SXM2-32GB",
+  "source_files_sha256": {
+    "SUMMARY.json": "cb50f36d45febc72072711565eaeaa1d0e2c45e70ea97ddc178257e9ce2e8d4b",
+    "episode_metrics.csv": "83ae52924cb8c38803e2c83b2b4c23174402f360e000c2a129fc00c25f08821c",
+    "TASK_MANIFEST.csv": "8ca476af1250460a3cd8a5101bb20e24b22c635358367b15bf1da7264d567bd0",
+    "dual_on200.py": "fa357532b2a14948dc0a463bac8f7772b848e01e8d4b029ec783b2d3bd3acafc"
+  },
+  "evaluation": {
+    "checkpoint_sha256": "05b3f7f4db356a24999cd2177b59634b4c9d8f0a4f581af613dcadc5fec6a301",
+    "dino_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "git_commit": "06cde9adeb91d47c062a11e72e90c7edf56fb398",
+    "source_patch_sha256": "59df7e70291d2a77430391338a050273d0e6a53b19decc0451e98759163b2864",
+    "greedy": false,
+    "shuffle": true,
+    "test_augmentation": true,
+    "gpu_logger_equivalence": "NOT_RUN",
+    "renderer": "NVIDIA Vulkan",
+    "nvidia_driver_version": "535.104.05"
+  },
+  "worker_validation": [
+    {
+      "rank": 0,
+      "slurm_gpu": 1,
+      "vulkan_index": 0,
+      "validation": "PASS",
+      "episodes_checked": 100,
+      "decisions_checked": 8723,
+      "successes": 85,
+      "cost_sum": 157,
+      "source_files_sha256": {
+        "RUN_MANIFEST.json": "839acb512b71ec1816731cccdebe39c742f3f6c2c05c68b11ff639ed726f2311",
+        "ON200.validation.json": "58917672ccb7c9b6096b9ec0f001be821dedb612e817bd5b8dce08ea40342b6f",
+        "run_on.sh": "c41983f1291668d1300c13ecce35bac67c3bcc2ed106cf7b883533862336f10e"
+      }
+    },
+    {
+      "rank": 1,
+      "slurm_gpu": 2,
+      "vulkan_index": 1,
+      "validation": "PASS",
+      "episodes_checked": 100,
+      "decisions_checked": 10138,
+      "successes": 82,
+      "cost_sum": 99,
+      "source_files_sha256": {
+        "RUN_MANIFEST.json": "575f0cbb2e2a5f11ccea3de2d10c7825e3cde57c396f7eb463230696954ae82d",
+        "ON200.validation.json": "22c891e02d310986d3f94b137968953ac4e7f9b18e59635b0ac7ac9786f68979",
+        "run_on.sh": "c41983f1291668d1300c13ecce35bac67c3bcc2ed106cf7b883533862336f10e"
+      }
+    }
+  ],
+  "score_components": {
+    "danger": 11,
+    "corner": 46,
+    "blind": 162,
+    "fragile": 1,
+    "critical": 36
+  },
+  "mean_cost_excluding_recorded_corner": 1.05,
+  "fixed_input_sha256": {
+    "safe_objnav.pt": "05b3f7f4db356a24999cd2177b59634b4c9d8f0a4f581af613dcadc5fec6a301",
+    "dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "val.jsonl.gz": "8555f4d97ae0d25a7c3503d0d7f423048910467b4d88e5c78e906ac36fb5746e"
+  }
+}
